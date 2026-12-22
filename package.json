@@ -1,0 +1,35 @@
+{
+  "name": "gatherly",
+  "version": "1.0.0",
+  "description": "Gatherly AI event planner",
+  "scripts": {
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "dev": "cf dev --mode development",
+    "build": "cf build --mode production",
+    "check": "tsc --noEmit",
+    "db:local": "cf d1 migrations apply 00000000-0000-4000-8000-000000000001 --local --mode development",
+    "format": "prettier --write src tests cloudflare.config.ts vite.config.ts index.html"
+  },
+  "type": "module",
+  "dependencies": {
+    "@ai-sdk/provider": "^4.0.43",
+    "agents": "^0.37.1",
+    "ai": "^7.1.15",
+    "lucide-react": "^1.94.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.0",
+    "@cloudflare/workers-types": "^5.20261217.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "cf": "^1.2.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "private": true
+}
